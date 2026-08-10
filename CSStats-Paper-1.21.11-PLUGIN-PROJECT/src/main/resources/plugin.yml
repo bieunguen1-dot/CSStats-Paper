@@ -1,0 +1,15 @@
+name: CSStats
+version: '1.0.0'
+main: com.biu.csstats.CSStatsPlugin
+description: CS Stats system
+author: Bieu
+api-version: '1.21.11'
+commands:
+  cs:
+    description: CS Stats commands
+    usage: /cs
+    aliases: [csstats]
+permissions:
+  csstats.admin:
+    description: Allows /cs set
+    default: op
